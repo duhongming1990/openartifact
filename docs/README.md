@@ -42,6 +42,12 @@ These pages are also published, one version per release, at <https://openartifac
 | [Release bundles](repositories/release-bundles.md) | Release bundles and promotion pipelines |
 | [Copy and move](repositories/copy-and-move.md) | Copy or move package versions between hosted repositories: CLI, web UI, API, permissions |
 
+## Comparison
+
+| Page | Contents |
+|---|---|
+| [Harbor, Nexus, Artifactory, Gitea and OpenArtifact](comparison/artifact-managers.md) | A capability-by-capability comparison with the four products OpenArtifact is most often weighed against: formats, proxy and group, auth, storage, security, operations and ecosystem |
+
 ## Migration
 
 | Page | Contents |
